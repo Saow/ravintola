@@ -21,12 +21,40 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-100 w-full">
+<body class="w-full">
 
     <header class="bg-black w-full h-24 flex items-center justify-between px-4">
         <img src="images.jpg" id="logo" alt="logo" class="w-16 h-16 select-none">
-        <h1 class="text-xl text-white font-semibold">Malakai Ravintola</h1>
+        <button id="menu-button" class="text-white text-2xl md:hidden z-50 relative">
+            &#9776;
+        </button>
+        <nav id="menu" class="hidden fixed top-0 left-0 w-full h-full bg-black flex flex-col items-center justify-center text-white text-2xl">
+            <button id="close-menu" class="fixed top-10 right-5 text-3xl">&times;</button> <!-- Close button  ongelmia-->
+            <a href="#" class="hover:text-gray-400">Etusivu</a>
+            <a href="#" class="hover:text-gray-400">Ruokalista</a>
+            <a href="#" class="hover:text-gray-400">Meistä</a>
+            <a href="#" class="hover:text-gray-400">Yhteystiedot</a>
+        </nav>
     </header>
+    
+    <script>
+        const menuButton = document.getElementById("menu-button");
+        const menu = document.getElementById("menu");
+        const closeMenu = document.getElementById("close-menu");
+    
+        menuButton.addEventListener("click", function() {
+            menu.classList.remove("hidden");
+            menuButton.classList.add("hidden");
+        });
+        
+        closeMenu.addEventListener("click", function() {
+            menu.classList.add("hidden");
+            menuButton.classList.remove("hidden");
+        });
+    </script>
+    
+    
+    
 
     <main class="flex flex-col items-center mt-12">
         <h2 class="text-5xl font-bold mb-3 text-center">Tervetuloa<br> Malakai Ravintolaan</h2>
@@ -62,7 +90,7 @@
         </section>
 
         <section class="max-w-4xl mx-auto my-12 p-6 rounded-lg">
-            <h2 class="text-3xl font-bold mb-6">Ruokalista</h2>
+            <h2 class="text-5xl font-bold mb-6">Ruokalista</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- Dish 1 -->
                 <div>
