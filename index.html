@@ -1,53 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Malakai Ravintola</title>
+    <title>Malakai Ravintola | Paras Ravintola Lempäälässä</title>
+    <meta name="description" content="Malakai Ravintola on suosittu ravintola Lempäälässä, tarjoamme herkullista ruokaa ja juomia upeassa tunnelmassa. Tutustu menuumme ja tule nauttimaan!">
+    <meta name="keywords" content="ravintola Lempäälä, Malakai Ravintola, paras ravintola, ruokalista, Tampereentie 414, Sääksjärvi, Sääksjärven Ravintola, Malakai, Malakai Restaurant, Restaurant Malakai, Restaurant Lempäälä, Lempäälä Restaurant">
+    <meta name="author" content="Malakai Ravintola">
+    <meta property="og:title" content="Malakai Ravintola | Paras Ravintola Lempäälässä">
+    <meta property="og:description" content="Malakai Ravintola tarjoaa herkullista ruokaa ja juomia Lempäälässä. Katso menu ja vieraile meillä!">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:url" content="https://www.malakai.fi">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="logo.jpg" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-    <header class="header">
-        <h1>Malakai Ravintola</h1>
+
+<body class="bg-gray-100 w-full">
+
+    <header class="bg-black w-full h-24 flex items-center justify-between px-4">
+        <img src="logo.jpg" id="logo" alt="logo" class="w-16 h-16 select-none">
+        <h1 class="text-xl text-white font-semibold">Malakai Ravintola</h1>
     </header>
 
-    <!-- menu -->
-    <div id="menu">
-        <table>
-            <tr>
-                <th>Ruoka</th>
-                <th>Hinta</th>
-            </tr>
-            <tr>
-                <td>Pizza</td>
-                <td>5€</td>
-            </tr>
-            <tr>
-                <td>Pasta</td>
-                <td>10€</td>
-            </tr>
-            <tr>
-                <td>Salad</td>
-                <td>7€</td>
-            </tr>
-            <tr>
-                <td>Steak</td>
-                <td>15€</td>
-            </tr>
+    <main class="flex flex-col items-center mt-12">
+        <h2 class="text-5xl font-bold mb-6 text-center">Tervetuloa Malakai Ravintolaan</h2>
+        <p class="text-lg w-4/6 mb-8 text-center">
+            <strong class="text-2xl">Tervetuloa nauttimaan makuelämyksistä!</strong><br></br>
+        </p>
+
+        <section class="flex flex-col md:flex-row items-center md:items-start max-w-4xl mx-auto my-5 p-6 border-2 border-black rounded-lg">
+            <img src="example.jpg" alt="Esimerkkikuva" class="w-full md:w-[calc(50%-1.5rem)] h-full">
+            <div class="text-center md:text-left w-full md:w-[calc(50%-1.5rem)]">
+                <h2 class="text-2xl font-bold mb-4">Meistä</h2>
+                <strong>Malakai Ravintola</strong> on perustettu vuonna 2025 ja sijaitsee Lempäälässä osoitteessa
+                <strong>Tampereentie 414</strong>.<br><br>
+                Tarjoamme laajan valikoiman herkullisia ruokia ja juomia.<br><br>
+            </div>
+        </section>
+        
+        <section class="flex flex-col md:flex-row items-center md:items-start max-w-4xl mx-auto p-6 border-2 border-black rounded-lg my-5"> 
+            <div class="text-center md:text-left w-full md:w-screen border-2 border-black h-full">
+                <h2 class="text-2xl font-bold mb-4 ">Pizza</h2>
+                Laaja valikoima Pizzaa.
+            </div>
+            <img src="example.jpg" alt="Esimerkkikuva" class="w-full md:w-screen mb-4 md:mb-0 h-auto ">
+        </section>
+        
+        <section class="flex flex-col md:flex-row items-center md:items-start max-w-4xl mx-auto my-5 p-6 border-2 border-black rounded-lg">
+            <img src="example.jpg" alt="Esimerkkikuva" class="w-full md:w-screen mb-4 md:mb-0 h-full ">
+            <div class="text-center md:text-left w-full md:w-screen border-2 border-black h-full">
+                <h2 class="text-2xl font-bold mb-4">Kebab</h2>
+                <strong>Malakai Ravintola</strong> on perustettu vuonna 2025 ja sijaitsee Lempäälässä osoitteessa
+                <strong>Tampereentie 414</strong>.<br><br>
+                Tarjoamme laajan valikoiman herkullisia ruokia ja juomia.<br><br>
+            </div>
+        </section>
+        
+
+        <h2 class="text-3xl font-bold mb-6">Ruokalista</h2>
+
+        <table class="w-5/6 md:w-2/6 border-collapse bg-white shadow-lg text-lg rounded-lg overflow-hidden">
+            <thead>
+                <tr class="bg-orange-600 text-white">
+                    <th class="p-4 border">Ruoka</th>
+                    <th class="p-4 border w-2/6">Hinta</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="hover:bg-orange-100 transition-colors duration-300">
+                    <td class="p-4 border">Pizza</td>
+                    <td class="p-4 border">5€</td>
+                </tr>
+                <tr class="bg-gray-100 hover:bg-orange-100 transition-colors duration-300">
+                    <td class="p-4 border">Pasta</td>
+                    <td class="p-4 border">10€</td>
+                </tr>
+                <tr class="hover:bg-orange-100 transition-colors duration-300">
+                    <td class="p-4 border">Salaatti</td>
+                    <td class="p-4 border">7€</td>
+                </tr>
+                <tr class="bg-gray-100 hover:bg-orange-100 transition-colors duration-300">
+                    <td class="p-4 border">Pihvi</td>
+                    <td class="p-4 border">15€</td>
+                </tr>
+            </tbody>
         </table>
-    </div>
-    
-    <!-- kartta -->
-    <div class="map">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1909.2560436589729!2d23.7622978!3d61.410426599999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468edf7f7b8e96fb%3A0x474ec0b3ab27f043!2sMalakai%20Ravintola!5e0!3m2!1sfi!2sfi!4v1738063256462!5m2!1sfi!2sfi" width="1000" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    </div>
-    </div>
-    
-    <!-- alapalkki/footer -->
-    <footer>
-        <p>+358 0453537000</p>
-        <p>Malakai Ravintola</p>
-        <p>Tampereentie 414, 33880 Lempäälä</p>
+    </main>
+
+    <section class="flex flex-col items-center mt-12">
+        <h2 class="text-3xl font-bold mb-6">Sijaintimme</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1909.2560436589729!2d23.7622978!3d61.410426599999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468edf7f7b8e96fb%3A0x474ec0b3ab27f043!2sMalakai%20Ravintola!5e0!3m2!1sfi!2sfi!4v1738063256462!5m2!1sfi!2sfi" class="w-2/5 h-96 mt-8" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer class="mt-8 text-white flex flex-col bg-black p-8 w-full">
+        <div class="flex justify-between mb-4">
+
+            <!-- Yhteystiedot -->
+            <div>
+                <p class="font-bold text-lg">Malakai Ravintola</p>
+                <p class="text-md">Tampereentie 414, 33880 Lempäälä</p>
+                <p class="text-md">+358 0453537000</p>
+                <p class="text-md"><a href="mailto:saaksjarvenpizzakebab@outlook.com" class="underline">saaksjarvenpizzakebab@outlook.com</a></p>
+            </div>
+
+            <!-- Aikataulut -->
+            <div class="flex flex-col items-end">
+                <p class="text-md">Aukioloajat:</p>
+                <p class="text-md">Maanantai - Torstai 11-21</p>
+                <p class="text-md">Perjantai - Lauantai 11-22</p>
+                <p class="text-md">Sunnuntai 11-21</p>
+            </div>
+        </div>
+
+        <!-- Sosiaalisen median linkit -->
+        <div class="flex space-x-4">
+            <a href="https://www.tiktok.com/@malakairavintola" target="_blank" class="text-xl flex">
+                <img src="tiktok.png" alt="TikTok" class="w-8 h-8">
+                @malakairavintola
+            </a>
+        </div>
+        <div class="justify-center flex flex-col">
+            <p class="text-md text-center">© 2025 Malakai Ravintola</p>
+        </div>
     </footer>
     
-    <script src="script.js"></script>
 </body>
 </html>
